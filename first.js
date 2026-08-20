@@ -15,7 +15,7 @@ class Node {
  */
 let arr = [12, 2, 3, 3, 42, 3, 4];
 
-<<<<<<< HEAD
+// <<<<<<< HEAD
 export function solve(input) {
     if (!input || input.length === 0) {
         return "enter the value first";
@@ -38,7 +38,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     console.log("Run your samples here. Example:");
     console.log("solve()", solve());
 }
-=======
+
 //This example for centralized system
 //Here, one function processRequest() handles everything.
 
@@ -76,4 +76,4 @@ function subtract(a, b) {
 
 console.log(sum(10, 5));       // 15
 console.log(multiply(10, 5));  // 50
->>>>>>> 1d95418 (Descibing centralized and decentralized example)
+// >>>>>>> 1d95418 (Descibing centralized and decentralized example)
