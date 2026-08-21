@@ -41,4 +41,15 @@ x = "thisisstring"
 
 for i in x:
   print(i)
-  
+
+  for i in x:
+    if i == "i":
+      print("i found the i")
+        # print(x.find(i))
+  else:
+    print("i didnt find the i")
+# print(x[0])
+
+x = "hello i am learning python"
+
+print(x.find("i"))
